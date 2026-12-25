@@ -59,7 +59,7 @@
   /* ===== 分区（高度按文件数加权伸缩） ===== */
   .sec {
     background: #fff; border: 1px solid #E8EEF6; border-radius: 8px;
-    padding: 1px 7px 2px; margin-top: 2px;
+    padding: 0px 7px 1px; margin-top: 1px;
     display: flex; flex-direction: column;
   }
   .sec-head {
@@ -76,7 +76,7 @@
   .os-mini { font-size: 7.5px; font-weight: 600; border-radius: 3px; padding: 1px 4px; margin-left: auto; white-space: nowrap; flex-shrink: 0; box-shadow: inset 0 0 0 1px rgba(0,0,0,.05); }
 
   /* ===== 文件行（可随屏高伸缩，封顶 25px） ===== */
-  .frow { display: flex; align-items: center; gap: 5px; padding: 0px 1px; cursor: pointer; flex: 1 1 0; max-height: 25px; }
+  .frow { display: flex; align-items: center; gap: 5px; padding: 0px 1px; cursor: pointer; flex: 1 1 0; max-height: 24px; }
   .frow:active { background: #F7FAFD; }
   .badge {
     flex-shrink: 0; width: 23px; height: 15px; border-radius: 4px;
@@ -112,7 +112,7 @@
   <div class="hero-inner">
     <div>
       <h1>CVS组 · 培训资料库</h1>
-      <p class="sub" id="sub">按业务场景 · 共 <b>21</b> 份 · <b>6</b> 大场景</p>
+      <p class="sub" id="sub">按业务场景 · 共 <b>22</b> 份 · <b>6</b> 大场景</p>
     </div>
     <div class="logo-box"><img src="assets/logo.png" alt="CVS组"></div>
   </div>
@@ -229,11 +229,11 @@
           </div>
         </div>
   </section>
-  <section class="sec" id="sc-expense" style="flex-grow:4;flex-shrink:0">
+  <section class="sec" id="sc-expense" style="flex-grow:5;flex-shrink:0">
     <div class="sec-head">
       <svg class="sec-ic" viewBox="0 0 24 24" fill="none" stroke="#1C6FDB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="background:#1C6FDB1F"><path d="M5 3h14v18l-2.3-1.6-2.4 1.6-2.3-1.6L9.7 21 7.3 19.4 5 21z"/><path d="M8.5 8h7M8.5 12h5"/></svg>
       <span class="sec-title">渠道政策与费用</span>
-      <span class="cnt" style="color:#1C6FDB;background:#1C6FDB1F">4</span>
+      <span class="cnt" style="color:#1C6FDB;background:#1C6FDB1F">5</span>
       <span class="os-pill" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span>
       <span class="sec-desc">政策费用、产品与旺金币</span>
     </div>
@@ -268,14 +268,24 @@
             <button class="mini dl" data-href="files/%E6%B8%A0%E9%81%93%E6%94%BF%E7%AD%96%E8%B4%B9%E7%94%A8%E5%BD%A2%E5%BC%8F%E4%BB%8B%E7%BB%8D%E4%B8%8E%E6%97%BA%E9%87%91%E5%B8%81%E4%BD%BF%E7%94%A8%E8%A7%84%E5%88%99.pdf" style="background:#1C6FDB">下载</button>
           </div>
         </div>
-        <div class="frow" data-name="cvs渠道产品手册.pdf cvs渠道产品手册.pdf cvs渠道产品卖点、规格与建议零售价。">
+        <div class="frow" data-name="cvs商品手册.pdf cvs商品手册.pdf cvs渠道产品卖点、规格与建议零售价。">
           <span class="badge pdf">PDF</span>
           <div class="frow-t">
-            <div class="fname"><span class="fn-t">CVS渠道产品手册.pdf</span><span class="os-mini" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span></div>
+            <div class="fname"><span class="fn-t">CVS商品手册.pdf</span><span class="os-mini" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span></div>
             <div class="fintro">CVS渠道产品卖点、规格与建议零售价。<span class="fmeta"> · 4.5 MB · 12月24日更新</span></div>
           </div>
           <div class="frow-a">
-            <button class="mini dl" data-href="files/CVS%E6%B8%A0%E9%81%93%E4%BA%A7%E5%93%81%E6%89%8B%E5%86%8C.pdf" style="background:#1C6FDB">下载</button>
+            <button class="mini dl" data-href="files/CVS%E5%95%86%E5%93%81%E6%89%8B%E5%86%8C.pdf" style="background:#1C6FDB">下载</button>
+          </div>
+        </div>
+        <div class="frow" data-name="酒品组产品手册_261212_目录 .pdf 商品目录.pdf 酒品口味、规格与建议零售价目录。">
+          <span class="badge pdf">PDF</span>
+          <div class="frow-t">
+            <div class="fname"><span class="fn-t">商品目录.pdf</span><span class="os-mini" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span></div>
+            <div class="fintro">酒品口味、规格与建议零售价目录。<span class="fmeta"> · 285 KB · 12月25日更新</span></div>
+          </div>
+          <div class="frow-a">
+            <button class="mini dl" data-href="files/%E9%85%92%E5%93%81%E7%BB%84%E4%BA%A7%E5%93%81%E6%89%8B%E5%86%8C_261212_%E7%9B%AE%E5%BD%95%20.pdf" style="background:#1C6FDB">下载</button>
           </div>
         </div>
   </section>
@@ -556,11 +566,11 @@
           </div>
         </div>
   </section>
-  <section class="sec" id="dom-shangpindingdan" style="flex-grow:4;flex-shrink:0">
+  <section class="sec" id="dom-shangpindingdan" style="flex-grow:5;flex-shrink:0">
     <div class="sec-head">
       <svg class="sec-ic" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="background:#22C55E1F"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.3 7 12 12 20.7 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
       <span class="sec-title">商品订单域</span>
-      <span class="cnt" style="color:#22C55E;background:#22C55E1F">4</span>
+      <span class="cnt" style="color:#22C55E;background:#22C55E1F">5</span>
       <span class="sec-desc">商品、库存、订单、支付与政策陈列管理</span>
     </div>
     
@@ -584,14 +594,24 @@
             <button class="mini dl" data-href="files/%E6%B8%A0%E9%81%93%E6%94%BF%E7%AD%96%E8%B4%B9%E7%94%A8%E5%BD%A2%E5%BC%8F%E4%BB%8B%E7%BB%8D%E4%B8%8E%E6%97%BA%E9%87%91%E5%B8%81%E4%BD%BF%E7%94%A8%E8%A7%84%E5%88%99.pdf" style="background:#22C55E">下载</button>
           </div>
         </div>
-        <div class="frow" data-name="cvs渠道产品手册.pdf cvs渠道产品手册.pdf cvs渠道产品卖点、规格与建议零售价。">
+        <div class="frow" data-name="cvs商品手册.pdf cvs商品手册.pdf cvs渠道产品卖点、规格与建议零售价。">
           <span class="badge pdf">PDF</span>
           <div class="frow-t">
-            <div class="fname"><span class="fn-t">CVS渠道产品手册.pdf</span><span class="os-mini" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span></div>
+            <div class="fname"><span class="fn-t">CVS商品手册.pdf</span><span class="os-mini" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span></div>
             <div class="fintro">CVS渠道产品卖点、规格与建议零售价。<span class="fmeta"> · 4.5 MB · 12月24日更新</span></div>
           </div>
           <div class="frow-a">
-            <button class="mini dl" data-href="files/CVS%E6%B8%A0%E9%81%93%E4%BA%A7%E5%93%81%E6%89%8B%E5%86%8C.pdf" style="background:#22C55E">下载</button>
+            <button class="mini dl" data-href="files/CVS%E5%95%86%E5%93%81%E6%89%8B%E5%86%8C.pdf" style="background:#22C55E">下载</button>
+          </div>
+        </div>
+        <div class="frow" data-name="酒品组产品手册_261212_目录 .pdf 商品目录.pdf 酒品口味、规格与建议零售价目录。">
+          <span class="badge pdf">PDF</span>
+          <div class="frow-t">
+            <div class="fname"><span class="fn-t">商品目录.pdf</span><span class="os-mini" style="color:#1C6FDB;background:#E7F0FC">造旺小助手APP</span></div>
+            <div class="fintro">酒品口味、规格与建议零售价目录。<span class="fmeta"> · 285 KB · 12月25日更新</span></div>
+          </div>
+          <div class="frow-a">
+            <button class="mini dl" data-href="files/%E9%85%92%E5%93%81%E7%BB%84%E4%BA%A7%E5%93%81%E6%89%8B%E5%86%8C_261212_%E7%9B%AE%E5%BD%95%20.pdf" style="background:#22C55E">下载</button>
           </div>
         </div>
         <div class="frow" data-name="常态售后操作指引.pdf 常态售后操作指引.pdf 常态售后申请的操作流程与处理规则。">
@@ -666,7 +686,7 @@
   </section></div>
   </main>
   <div class="empty" id="empty">没有找到匹配的资料，换个关键词试试</div>
-  <footer>CVS组内部培训资料 · 仅供内部学习使用 · 更新至 2026-12-24</footer>
+  <footer>CVS组内部培训资料 · 仅供内部学习使用 · 更新至 2026-12-25</footer>
 </div>
 
 <script>
@@ -771,8 +791,8 @@
       tabs.forEach(function (t) { t.classList.toggle('active', t === tab); });
       Object.keys(views).forEach(function (k) { views[k].classList.toggle('active', k === v); });
       sub.innerHTML = v === 'scene'
-        ? '按业务场景 · 共 <b>21</b> 份 · <b>6</b> 大场景'
-        : '按系统域 · 共 <b>21</b> 份 · <b>6</b> 个域';
+        ? '按业务场景 · 共 <b>22</b> 份 · <b>6</b> 大场景'
+        : '按系统域 · 共 <b>22</b> 份 · <b>6</b> 个域';
       applyFilter();
     });
   });
